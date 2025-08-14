@@ -1,0 +1,38 @@
+{
+  "name": "nodejs-learning",
+  "version": "1.0.0",
+  "description": "Node.js学习项目，包含HTTP服务器、文件操作、静态资源服务器等示例代码",
+  "main": "static_asset_server/server.js",
+  "scripts": {
+    "start": "node static_asset_server/server.js",
+    "dev": "node static_asset_server/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "node static_asset_server/server.js",
+    "buffer-demo": "node 8.12/hello.js",
+    "file-demo": "node 8.13/1_write_file.js",
+    "http-demo": "node 8.14/2_create_http.js"
+  },
+  "keywords": [
+    "nodejs",
+    "http-server",
+    "file-system",
+    "buffer",
+    "streams",
+    "static-server",
+    "learning",
+    "examples"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/nodejs-learning.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/nodejs-learning/issues"
+  },
+  "homepage": "https://github.com/yourusername/nodejs-learning#readme"
+}
